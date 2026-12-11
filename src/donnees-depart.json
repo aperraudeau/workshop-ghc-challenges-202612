@@ -1,0 +1,30 @@
+{
+  "products": [
+    {"product_id": 1, "name": "Vélo Horizon", "category": "Vélos"},
+    {"product_id": 2, "name": "Vélo Atlas", "category": "Vélos"},
+    {"product_id": 3, "name": "Paire de roues Trail", "category": "Composants"},
+    {"product_id": 4, "name": "Kit sorties longues", "category": "Accessoires"}
+  ],
+  "sales": [
+    {"sale_id": 1, "date": "2025-01-05", "product_id": 1, "channel": "Internet", "amount_cents": 120000},
+    {"sale_id": 2, "date": "2025-01-16", "product_id": 3, "channel": "Revendeur", "amount_cents": 80000},
+    {"sale_id": 3, "date": "2025-02-08", "product_id": 4, "channel": "Internet", "amount_cents": 45000},
+    {"sale_id": 4, "date": "2025-02-21", "product_id": 1, "channel": "Revendeur", "amount_cents": 110000},
+    {"sale_id": 5, "date": "2025-03-06", "product_id": 2, "channel": "Internet", "amount_cents": 160000},
+    {"sale_id": 6, "date": "2025-03-19", "product_id": 3, "channel": "Revendeur", "amount_cents": 95000},
+    {"sale_id": 7, "date": "2025-04-04", "product_id": 3, "channel": "Internet", "amount_cents": 72000},
+    {"sale_id": 8, "date": "2025-04-23", "product_id": 2, "channel": "Revendeur", "amount_cents": 150000},
+    {"sale_id": 9, "date": "2025-05-11", "product_id": 2, "channel": "Internet", "amount_cents": 190000},
+    {"sale_id": 10, "date": "2025-05-18", "product_id": 1, "channel": "Revendeur", "amount_cents": 125000},
+    {"sale_id": 11, "date": "2025-06-07", "product_id": 3, "channel": "Internet", "amount_cents": 85000},
+    {"sale_id": 12, "date": "2025-06-20", "product_id": 2, "channel": "Revendeur", "amount_cents": 210000},
+    {"sale_id": 13, "date": "2025-08-03", "product_id": 1, "channel": "Internet", "amount_cents": 110000},
+    {"sale_id": 14, "date": "2025-08-18", "product_id": 3, "channel": "Revendeur", "amount_cents": 65000},
+    {"sale_id": 15, "date": "2025-09-05", "product_id": 4, "channel": "Internet", "amount_cents": 35000},
+    {"sale_id": 16, "date": "2025-09-22", "product_id": 2, "channel": "Revendeur", "amount_cents": 145000},
+    {"sale_id": 17, "date": "2025-10-08", "product_id": 3, "channel": "Internet", "amount_cents": 85000},
+    {"sale_id": 18, "date": "2025-10-20", "product_id": 1, "channel": "Revendeur", "amount_cents": 95000},
+    {"sale_id": 19, "date": "2025-11-14", "product_id": 4, "channel": "Internet", "amount_cents": 45000},
+    {"sale_id": 20, "date": "2025-12-10", "product_id": 2, "channel": "Revendeur", "amount_cents": 180000}
+  ]
+}
